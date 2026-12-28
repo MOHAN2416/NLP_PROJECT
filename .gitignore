@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Generated data artifacts (keep directory structure via .gitkeep)
+data/*.json
+data/*.html
+!data/.gitkeep
+
+# Streamlit local settings / secrets
+.streamlit/secrets.toml
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store

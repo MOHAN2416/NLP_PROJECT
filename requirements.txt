@@ -1,0 +1,7 @@
+requests
+python-dotenv
+openai
+networkx
+pyvis
+streamlit
+pandas
