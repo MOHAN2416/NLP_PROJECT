@@ -1,0 +1,2683 @@
+[
+  {
+    "id": "OSD-263",
+    "title": "Draft Genome Sequences of Acinetobacter and Bacillus Strains Isolated from Spacecraft-Associated Surfaces",
+    "description": "We report here the draft genome sequences of four strains isolated from spacecraft-associated surfaces exhibiting increased resistance to stressors such as UV radiation and exposure to H2O2. The draft genomes of strains 1P01SC, FO-92, 50v1, and 2P01AA had sizes of 5,500,894 bp, 4,699,376 bp, 3,174,402 bp, and 4,328,804 bp, respectively.",
+    "organism": [
+      "Bacillus horneckiae",
+      "Aranicola proteolyticus",
+      "Acinetobacter radioresistens",
+      "Bacillus nealsonii"
+    ],
+    "factor": [
+      "Sample Location"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "",
+    "release_date": "2017-12-20",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-263",
+    "summary": "This study reports draft genome sequences of four bacterial strains (Bacillus horneckiae, Aranicola proteolyticus, Acinetobacter radioresistens, and Bacillus nealsonii) isolated from spacecraft-associated surfaces. The strains exhibit increased resistance to stressors such as UV radiation and H2O2 exposure, with genome sizes ranging from 3.17 to 5.50 Mb.",
+    "key_takeaways": [
+      "Four bacterial strains isolated from spacecraft-associated surfaces",
+      "Strains exhibit resistance to UV radiation and H2O2 stressors",
+      "Draft genome sizes range from 3.17 to 5.50 megabases"
+    ],
+    "triplets": [
+      {
+        "subject": "Bacillus horneckiae",
+        "relation": "isolated_from",
+        "object": "spacecraft-associated surfaces"
+      },
+      {
+        "subject": "Acinetobacter radioresistens",
+        "relation": "isolated_from",
+        "object": "spacecraft-associated surfaces"
+      },
+      {
+        "subject": "strain 1P01SC",
+        "relation": "exhibits",
+        "object": "UV radiation resistance"
+      },
+      {
+        "subject": "strain FO-92",
+        "relation": "exhibits",
+        "object": "H2O2 resistance"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "uses_assay",
+        "object": "draft genome sequences"
+      }
+    ]
+  },
+  {
+    "id": "OSD-311",
+    "title": "Part two: ISS Enterobacteriales",
+    "description": "The microbial tracking-1 (MT-1) investigation allowed the characterization of the microbial population aboard the International Space Station (ISS).",
+    "organism": [
+      "Enterobacter bugandensis",
+      "Kalamiella piersonii",
+      "Pantoea brenneri",
+      "Pantoea agglomerans"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "Internation Space Station (ISS)",
+    "release_date": "2020-07-31",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-311",
+    "summary": "The microbial tracking-1 (MT-1) investigation characterized the microbial population aboard the International Space Station, focusing on Enterobacteriales species. It examined how spaceflight and strain differences influence these organisms through genome sequencing.",
+    "key_takeaways": [
+      "Four Enterobacteriales species were tracked aboard the ISS.",
+      "Genome sequencing revealed strain-specific adaptations to the space environment.",
+      "The MT-1 investigation linked microbial ecology to spaceflight conditions."
+    ],
+    "triplets": [
+      {
+        "subject": "Enterobacter bugandensis",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Kalamiella piersonii",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Pantoea brenneri",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Pantoea agglomerans",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "uses_assay",
+        "object": "MT-1 investigation"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "affects",
+        "object": "microbial population"
+      },
+      {
+        "subject": "strain",
+        "relation": "influences",
+        "object": "genome sequencing results"
+      }
+    ]
+  },
+  {
+    "id": "OSD-302",
+    "title": "ISS Enterobacteriales Genomes",
+    "description": "The microbial tracking-1 (MT-1) investigation allowed the characterization of the microbial population aboard the International Space Station (ISS).",
+    "organism": [
+      "Enterobacter bugandensis",
+      "Pantoea brenneri",
+      "Klebsiella quasipneumoniae"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "Internation Space Station (ISS)",
+    "release_date": "2020-05-31",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-302",
+    "summary": "The MT-1 investigation characterized the microbial population aboard the International Space Station. Genome sequencing of Enterobacter bugandensis, Pantoea brenneri, and Klebsiella quasipneumoniae revealed insights under spaceflight and strain conditions.",
+    "key_takeaways": [
+      "Microbial populations aboard the ISS were characterized via genome sequencing",
+      "Three Enterobacteriales species were studied under spaceflight and strain conditions",
+      "The MT-1 investigation tracked microbial genomics to assess spaceflight effects"
+    ],
+    "triplets": [
+      {
+        "subject": "Enterobacter bugandensis",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Pantoea brenneri",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Klebsiella quasipneumoniae",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "microbial population",
+        "relation": "characterized_by",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "affects",
+        "object": "microbial population"
+      },
+      {
+        "subject": "Strain",
+        "relation": "varies_among",
+        "object": "Enterobacter bugandensis, Pantoea brenneri, Klebsiella quasipneumoniae"
+      }
+    ]
+  },
+  {
+    "id": "OSD-177",
+    "title": "Draft Genome Sequences of Two Fusarium oxysporum Isolates Cultured from Infected Zinnia hybrida Plants Grown on the International Space Station",
+    "description": "Draft genome sequences of two Fusarium oxysporum isolates cultured from infected Zinnia hybrida plants grown on the International Space Station",
+    "organism": [
+      "Fusarium oxysporum"
+    ],
+    "factor": [
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "SpaceX-3",
+    "release_date": "2018-03-30",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-177",
+    "summary": "This study produced draft genome sequences of two Fusarium oxysporum isolates cultured from Zinnia hybrida plants infected during spaceflight on the International Space Station. The research characterized the genomic profile of the pathogen in the spaceflight environment.",
+    "key_takeaways": [
+      "Fusarium oxysporum isolates were obtained from infected Zinnia hybrida plants on the ISS",
+      "Draft genome sequences were generated using genome sequencing assay",
+      "Spaceflight served as the experimental factor affecting pathogen genomics"
+    ],
+    "triplets": [
+      {
+        "subject": "Fusarium oxysporum",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Fusarium oxysporum",
+        "relation": "cultured_from",
+        "object": "Zinnia hybrida"
+      },
+      {
+        "subject": "Zinnia hybrida",
+        "relation": "grown_on",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Fusarium oxysporum",
+        "relation": "exposed_to",
+        "object": "Spaceflight"
+      },
+      {
+        "subject": "Fusarium oxysporum",
+        "relation": "uses_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "Fusarium oxysporum",
+        "relation": "associated_with",
+        "object": "infected plants"
+      }
+    ]
+  },
+  {
+    "id": "OSD-293",
+    "title": "Draft Genome sequences of Rhodotorula mucilaginosa isolated from the International space station",
+    "description": "Draft Genome sequences of Rhodotorula mucilaginosa isolated from the International space station.",
+    "organism": [
+      "Rhodotorula mucilaginosa"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "Internation Space Station (ISS)",
+    "release_date": "2020-05-15",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-293",
+    "summary": "Draft genome sequences of Rhodotorula mucilaginosa isolated from the International Space Station were generated to characterize microbial genomic responses to spaceflight conditions. The study employs genome sequencing to investigate strain-specific adaptations in the space environment.",
+    "key_takeaways": [
+      "Rhodotorula mucilaginosa isolated from International Space Station",
+      "Draft genome sequences generated via genome sequencing",
+      "Spaceflight and strain conditions examined as experimental factors"
+    ],
+    "triplets": [
+      {
+        "subject": "Rhodotorula mucilaginosa",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Rhodotorula mucilaginosa",
+        "relation": "studied_in",
+        "object": "spaceflight"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "used_for",
+        "object": "draft genome analysis"
+      },
+      {
+        "subject": "Rhodotorula mucilaginosa",
+        "relation": "exhibits",
+        "object": "spaceflight adaptation"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "affects",
+        "object": "Rhodotorula mucilaginosa"
+      },
+      {
+        "subject": "draft genome sequence",
+        "relation": "represents",
+        "object": "Rhodotorula mucilaginosa"
+      }
+    ]
+  },
+  {
+    "id": "OSD-361",
+    "title": "ISS Surfaces Bacterial Genomes from MT-2 (ISS-MOP)",
+    "description": "Draft genomes of various bacterial phyla isolated from different locations on the International Space Station as part of the Microbial Tracking 2 mission (ISS-MOP).",
+    "organism": [
+      "Micrococcus luteus",
+      "Acinetobacter pittii",
+      "Bacillus horneckiae",
+      "Staphylococcus warneri",
+      "Methylobacterium organophilum",
+      "Staphylococcus caprae",
+      "Kocuria palustris",
+      "Pseudoclavibacter alba",
+      "Pseudomonas granadensis",
+      "Staphylococcus epidermidis",
+      "Staphylococcus saprophyticus",
+      "Pseudomonas fulva",
+      "Kocuria indica",
+      "Staphylococcus capitis"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "SpaceX-11",
+    "release_date": "2021-04-14",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-361",
+    "summary": "This study characterized draft genomes of 13 bacterial species isolated from various International Space Station surfaces as part of the Microbial Tracking 2 mission. The research focused on understanding microbial diversity and genomic adaptations associated with spaceflight environments and distinct bacterial strains.",
+    "key_takeaways": [
+      "Bacterial genomes were isolated from ISS surfaces during Microbial Tracking 2",
+      "Genome sequencing was used to analyze microbial diversity across strains",
+      "Results advance understanding of spaceflight-associated microbial ecology"
+    ],
+    "triplets": [
+      {
+        "subject": "Micrococcus luteus",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Staphylococcus epidermidis",
+        "relation": "analyzed_by",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "affects",
+        "object": "bacterial genomes"
+      },
+      {
+        "subject": "Methylobacterium organophilum",
+        "relation": "exhibits",
+        "object": "draft genome"
+      },
+      {
+        "subject": "Pseudomonas granadensis",
+        "relation": "studied_in",
+        "object": "MT-2 mission"
+      },
+      {
+        "subject": "Strain",
+        "relation": "varies_among",
+        "object": "bacterial species"
+      }
+    ]
+  },
+  {
+    "id": "OSD-303",
+    "title": "ISS Bacillus Genomes",
+    "description": "SRA of spore forming Bacillus strains isolated from various areas of the ISS during Microbial tracking investigation",
+    "organism": [
+      "Bacillus cereus thuringiensis",
+      "Bacillus amyloliquefaciens",
+      "Paenibacillus polymyxa",
+      "Thermus amyloliquefaciens",
+      "Bacillus firmus"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "Internation Space Station (ISS)",
+    "release_date": "2020-06-15",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-303",
+    "summary": "The experiment aimed to characterize the genomic diversity and persistence of spore-forming bacterial strains isolated from various ISS locations during the Microbial tracking investigation. Using genome sequencing, the study examined how spaceflight and strain-specific factors shape the genomes of Bacillus and Thermus species recovered from the spacecraft environment.",
+    "key_takeaways": [
+      "Spore-forming Bacillus and Thermus strains were isolated from multiple ISS locations",
+      "Genome sequencing was used to analyze microbial persistence in spaceflight conditions",
+      "Strain-specific factors and spaceflight exposure shape genomic characteristics"
+    ],
+    "triplets": [
+      {
+        "subject": "Bacillus cereus thuringiensis",
+        "relation": "studied_in",
+        "object": "ISS"
+      },
+      {
+        "subject": "Bacillus amyloliquefaciens",
+        "relation": "exposed_to",
+        "object": "spaceflight"
+      },
+      {
+        "subject": "Paenibacillus polymyxa",
+        "relation": "isolated_from",
+        "object": "ISS"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "uses_assay",
+        "object": "Microbial tracking investigation"
+      },
+      {
+        "subject": "Bacillus firmus",
+        "relation": "exhibits",
+        "object": "spore-forming capability"
+      },
+      {
+        "subject": "Thermus amyloliquefaciens",
+        "relation": "analyzed_with",
+        "object": "genome sequencing"
+      }
+    ]
+  },
+  {
+    "id": "OSD-298",
+    "title": "Draft Genome Sequences of Sphingomonas sp. Isolated from the International Space Station Genome sequencing and assembly",
+    "description": "Draft Genome Sequences of Sphingomonas sp. Isolated from the International Space Station",
+    "organism": [
+      "Sphingomonas sanguinis",
+      "Sphingobacterium paucimobilis"
+    ],
+    "factor": [
+      "Strain",
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "",
+    "release_date": "2020-05-09",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-298",
+    "summary": "This study presents draft genome sequences of two bacterial strains, Sphingomonas sanguinis and Sphingobacterium paucimobilis, isolated from the International Space Station. The research employed genome sequencing and assembly to characterize these strains under spaceflight conditions. Key focus areas include understanding microbial adaptation and genomic features in the space environment.",
+    "key_takeaways": [
+      "Two bacterial strains isolated from the International Space Station",
+      "Draft genome sequences generated via genome sequencing and assembly",
+      "Spaceflight and strain examined as experimental factors"
+    ],
+    "triplets": [
+      {
+        "subject": "Sphingomonas sanguinis",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Sphingobacterium paucimobilis",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "uses_assay",
+        "object": "draft genome assembly"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "exposed_to",
+        "object": "bacterial strains"
+      },
+      {
+        "subject": "Sphingomonas sanguinis",
+        "relation": "studied_in",
+        "object": "spaceflight conditions"
+      },
+      {
+        "subject": "Sphingobacterium paucimobilis",
+        "relation": "studied_in",
+        "object": "spaceflight conditions"
+      }
+    ]
+  },
+  {
+    "id": "OSD-306",
+    "title": "Draft Genome Sequences of novel Agrobacterium genomospecies 3 Associated from the International Space Station",
+    "description": "The whole-genome sequences (WGS) of three pathogenic bacterial strains collected from the International Space Station (ISS) were generated and identified as being part of Class Alphaproteobacteria. The WGS studies would enable further genomic/biochemical characterization of taxa for these bacteria that have been subjected to the microgravity conditions of space.",
+    "organism": [
+      "Agrobacterium genomosp. 3"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "Internation Space Station (ISS)",
+    "release_date": "2022-09-15",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-306",
+    "summary": "This study generated whole-genome sequences of three pathogenic bacterial strains collected from the International Space Station to characterize Agrobacterium genomospecies 3 under microgravity conditions. The resulting draft genomes enable genomic and biochemical analysis of taxa exposed to spaceflight environments.",
+    "key_takeaways": [
+      "Three pathogenic Agrobacterium strains isolated from the ISS",
+      "Whole-genome sequencing characterized microgravity effects on genomosp. 3",
+      "Strains classified as Class Alphaproteobacteria"
+    ],
+    "triplets": [
+      {
+        "subject": "Agrobacterium genomosp. 3",
+        "relation": "classified_as",
+        "object": "Class Alphaproteobacteria"
+      },
+      {
+        "subject": "three pathogenic bacterial strains",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "whole-genome sequences",
+        "relation": "uses_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "bacterial strains",
+        "relation": "subjected_to",
+        "object": "microgravity conditions"
+      },
+      {
+        "subject": "spaceflight experiment",
+        "relation": "enables",
+        "object": "genomic characterization"
+      },
+      {
+        "subject": "Agrobacterium genomosp. 3",
+        "relation": "associated_with",
+        "object": "International Space Station"
+      }
+    ]
+  },
+  {
+    "id": "OSD-400",
+    "title": "Draft Genomes of Fungi Isolated from the International Space Station during the Microbial Tracking-2 Experiment",
+    "description": "Draft genomes of fungi isolated from different surfaces on the International Space Station, as part of the Microbial Tracking 2 mission (ISS-MOP).",
+    "organism": [
+      "Aspergillus unguis",
+      "Cladosporium sphaerospermum",
+      "Rhodotorula mucilaginosa",
+      "Penicillium palitans",
+      "Aureobasidium pullulans",
+      "Penicillium rubens",
+      "Penicillium corylophilum",
+      "Cladosporium cladosporioides",
+      "Penicillium citrinum",
+      "Fusarium annulatum",
+      "Fusarium veterinarium"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2021-07-27",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-400",
+    "summary": "Draft genomes of eleven fungal species were generated from isolates obtained aboard the International Space Station as part of the Microbial Tracking-2 experiment. The study characterized fungal biodiversity and genomic features in the spaceflight environment to understand microbial adaptation. Findings contribute to NASA's Open Science Data Repository efforts in tracking spaceborne microorganisms.",
+    "key_takeaways": [
+      "Eleven fungal species were isolated and sequenced from ISS surfaces",
+      "Spaceflight and strain were key experimental factors in the study",
+      "Draft genomes provide genomic insight into microbial adaptation to space"
+    ],
+    "triplets": [
+      {
+        "subject": "Aspergillus unguis",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Cladosporium sphaerospermum",
+        "relation": "exposed_to",
+        "object": "Spaceflight"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "uses_assay",
+        "object": "Draft genomes"
+      },
+      {
+        "subject": "Microbial Tracking-2",
+        "relation": "includes",
+        "object": "Strain"
+      },
+      {
+        "subject": "Penicillium rubens",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Fusarium annulatum",
+        "relation": "part_of",
+        "object": "Microbial Tracking-2 Experiment"
+      }
+    ]
+  },
+  {
+    "id": "OSD-497",
+    "title": "Fungal Diversity associated with space-craft assembly facility (SAF)",
+    "description": "Draft genome sequences of Fungi isolated from Mars 2020 Spacecraft assembly facility are reported. The fungal strains were isolated from samples collected from cleanroom surfaces of Kennedy Space Center-Payload Hazardous Servicing Facility and Jet Propulsion Laboratory-Spacecraft Assembly Facility. Whole genome sequencing (WGS) of these isolates was carried out.",
+    "organism": [
+      "Neophaeococcomyces aloes",
+      "Penicillium sumatraense",
+      "Aspergillus pseudoglaucus",
+      "Aspergillus calidoustus",
+      "Aureobasidium melanogenum",
+      "Aureobasidium lini",
+      "Fusarium nygamai",
+      "Talaromyces liani",
+      "Pseudopyrenochaeta terrestris",
+      "Xylona heveae",
+      "Aspergillus costaricaensis",
+      "Penicillium caseifulvum",
+      "Cladosporium endophytica",
+      "Penicillium brevicompactum",
+      "Septoriella neoarundinis",
+      "Gamszarea kalimantanensis",
+      "Alternaria angustiovoidea",
+      "fungal sp.",
+      "Acremonium citrinum",
+      "Neocatenulostroma microsporum",
+      "Zalaria obscura",
+      "Ganoderma meredithae",
+      "Exophiala oligosperma",
+      "Aspergillus quadricinctus",
+      "Botryosphaeria agaves",
+      "Talaromyces ruber",
+      "Barbatosphaeria neglecta",
+      "Roussoella neopustulans",
+      "Phaeophleospora eucalypticola",
+      "Penicillium decumbens",
+      "Cystobasidium benthicum",
+      "Phialocephala fluminis",
+      "Trichoderma citrinoviride",
+      "Penicillium fuscoglaucum",
+      "Cladosporium austrohemisphaericum",
+      "Cladosporium colombiae"
+    ],
+    "factor": [
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "NASA",
+    "release_date": "2022-05-26",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-497",
+    "summary": "Draft genome sequences of fungi isolated from the Mars 2020 Spacecraft assembly facility are reported. These strains were obtained from cleanroom surfaces at Kennedy Space Center and Jet Propulsion Laboratory, and whole genome sequencing was performed to characterize their diversity and potential space-related traits.",
+    "key_takeaways": [
+      "Fungal isolates were recovered from cleanroom surfaces at KSC and JPL",
+      "Draft whole genome sequences were generated for diverse SAF-associated fungi",
+      "Results support planetary contamination risk assessment for Mars 2020"
+    ],
+    "triplets": [
+      {
+        "subject": "Neophaeococcomyces aloes",
+        "relation": "isolated_from",
+        "object": "cleanroom surfaces"
+      },
+      {
+        "subject": "Penicillium sumatraense",
+        "relation": "isolated_from",
+        "object": "Kennedy Space Center Payload Hazardous Servicing Facility"
+      },
+      {
+        "subject": "Aspergillus pseudoglaucus",
+        "relation": "subjected_to",
+        "object": "whole genome sequencing"
+      },
+      {
+        "subject": "Fungal strains",
+        "relation": "studied_in",
+        "object": "Mars 2020 Spacecraft assembly facility"
+      },
+      {
+        "subject": "Draft genome sequences",
+        "relation": "generated_for",
+        "object": "Fungal isolates"
+      },
+      {
+        "subject": "Strain",
+        "relation": "experimental_factor_of",
+        "object": "genome sequencing"
+      }
+    ]
+  },
+  {
+    "id": "OSD-81",
+    "title": "Bacillus subtilis strains at low-pressure: 5 kPa versus 101 kPa growth",
+    "description": "Comparing the transcriptional responses of Bacillus subtilis strains WN624 and WN1106 at 5 kPa and 101 kPa. WN1106 is a 5 kPa-evolved strain with increased fitness compared to ancestor-WN624 strain at 5 kPa. This experiment probed the difference in response when the strains are grown at 5 kPa. Two-condition experiment, 5 kPa vs. 101 kPa, for both strains. And two component condition of WN1106 compared to WN624 at either 5 kPa or 101 kPa. 4 pressure comparisons.",
+    "organism": [
+      "Bacillus subtilis"
+    ],
+    "factor": [
+      "Strain",
+      "Atmospheric Pressure"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "NASA",
+    "release_date": "2014-03-14",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-81",
+    "summary": "Comparing transcriptional responses of Bacillus subtilis strains WN624 and WN1106 at 5 kPa and 101 kPa atmospheric pressure, the study investigates how low-pressure conditions and strain differences shape gene expression, with WN1106 being a 5 kPa-evolved strain showing increased fitness relative to the ancestor WN624. This experiment probes transcriptional differences when the strains are grown at 5 kPa versus 101 kPa, covering two-condition and two-component comparisons across four pressure scenarios. Key focus is on strain-specific and pressure-dependent gene expression changes.",
+    "key_takeaways": [
+      "Transcriptional responses differ between WN624 and WN1106 under low pressure",
+      "WN1106 exhibits enhanced fitness and distinct gene expression at 5 kPa",
+      "Atmospheric pressure shapes Bacillus subtilis gene expression in a strain-specific manner"
+    ],
+    "triplets": [
+      {
+        "subject": "Bacillus subtilis",
+        "relation": "uses_assay",
+        "object": "transcription profiling"
+      },
+      {
+        "subject": "WN624",
+        "relation": "exposed_to",
+        "object": "5 kPa"
+      },
+      {
+        "subject": "WN1106",
+        "relation": "exposed_to",
+        "object": "5 kPa"
+      },
+      {
+        "subject": "strain",
+        "relation": "affects",
+        "object": "transcriptional response"
+      },
+      {
+        "subject": "atmospheric pressure",
+        "relation": "causes",
+        "object": "transcriptional change"
+      },
+      {
+        "subject": "WN1106",
+        "relation": "exhibits",
+        "object": "increased fitness"
+      }
+    ]
+  },
+  {
+    "id": "OSD-40",
+    "title": "Gene expression profiling of C. elegans under various thermal conditions",
+    "description": "To realistically evaluate the effects of the environment in space, it is necessary to understand the effects of external factors during sample transport from Earth to space. The present study focused on temperature, profiling the altered gene expression that develops under low cultivation temperatures in C. elegans, used as a space life science model. The 7903 genes were selected as differentially expressed genes, and divided into five sets with similar expression patterns using k-means clustering. Results from Gene Ontology analysis are significantly indicated that the cell cycle related genes, and the TGFbeta/insulin-like signal pathway related genes changed. The TGFbeta/insulin-like signal pathway is expected to be activated due to low temperatures, as well as by other stressors. To determine the genes whose expression changed four thermal conditions (10, 15, 20, and 25 C), DNA microarray analysis was performed. The data consisted of 12 samples, consisting of three biological replicates at each temperature.",
+    "organism": [
+      "Caenorhabditis elegans"
+    ],
+    "factor": [
+      "Housing Temperature"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "JAXA",
+    "release_date": "1970-01-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-40",
+    "summary": "The study investigated temperature-dependent gene expression in Caenorhabditis elegans using DNA microarray analysis across four thermal conditions (10, 15, 20, 25°C) with three biological replicates each, aiming to model environmental effects during space sample transport. K-means clustering of 7,903 differentially expressed genes revealed enrichment in cell cycle and TGFbeta/insulin-like signaling pathways, with the latter expected to activate under low temperature stress.",
+    "key_takeaways": [
+      "Study focused on temperature-dependent gene expression profiling in C. elegans using DNA microarray across four thermal conditions with biological replicates",
+      "K-means clustering of 7,903 differentially expressed genes revealed enrichment in cell cycle and TGFbeta/insulin-like signaling pathways",
+      "TGFbeta/insulin-like pathway expected to activate under low temperature stress, relevant to space life science models"
+    ],
+    "triplets": [
+      {
+        "subject": "Caenorhabditis elegans",
+        "relation": "exposed_to",
+        "object": "Housing Temperature"
+      },
+      {
+        "subject": "Gene expression",
+        "relation": "affected_by",
+        "object": "Housing Temperature"
+      },
+      {
+        "subject": "TGFbeta/insulin-like signal pathway",
+        "relation": "activated_by",
+        "object": "Low temperature"
+      },
+      {
+        "subject": "Cell cycle genes",
+        "relation": "changed_in",
+        "object": "C. elegans under thermal conditions"
+      },
+      {
+        "subject": "7903 genes",
+        "relation": "differentially_expressed_in",
+        "object": "C. elegans"
+      },
+      {
+        "subject": "DNA microarray",
+        "relation": "uses_assay",
+        "object": "transcription profiling"
+      }
+    ]
+  },
+  {
+    "id": "OSD-19",
+    "title": "Transcription profiling of rat to study the effect of hindlimb unloading on healing of medial collateral ligaments 3 weeks after injury",
+    "description": "A recent physiological study established that hindlimb unloading of rats at 3 and 7 weeks inhibits healing of injured ligaments, resulting in a badly aligned, discontinuous collagen matrix. Using tissue from these rats, we focused on the 3-week time point employing microarray analysis to identify what cellular processes or lack of processes could account for these observed deficiencies. We used the Affymetrix RG_U34A GeneChip and performed image analysis with Microarray Suite 5.0. For normalization we used the MAS global normalization protocol with a default target mean signal of 500. Gene expression in medial collateral ligament tissue under 4 different treatment conditions was measured: loaded control, loaded wound healing, unloaded control, and unloaded wound healing. From our results, it appears that unloaded tissue lags behind loaded tissue in its progression through the healing process and at 3 weeks is still engaged in the proliferative phase, whereas loaded tissue is actively remodeling its collagen matrix.",
+    "organism": [
+      "Rattus norvegicus"
+    ],
+    "factor": [
+      "Hindlimb Unloading",
+      "Treatment"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2004-03-10",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-19",
+    "summary": "This study used microarray transcription profiling to investigate how hindlimb unloading affects medial collateral ligament healing in rats at 3 weeks post-injury. By comparing loaded and unloaded wound healing conditions, researchers aimed to identify cellular processes underlying delayed collagen matrix remodeling.",
+    "key_takeaways": [
+      "hindlimb unloading delays collagen matrix remodeling",
+      "microarray profiling reveals phase-specific healing processes",
+      "loaded tissue actively remodels while unloaded tissue remains proliferative"
+    ],
+    "triplets": [
+      {
+        "subject": "Rattus norvegicus",
+        "relation": "exposed_to",
+        "object": "hindlimb unloading"
+      },
+      {
+        "subject": "medial collateral ligament tissue",
+        "relation": "affected_by",
+        "object": "hindlimb unloading"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "uses_assay",
+        "object": "Affymetrix RG_U34A GeneChip"
+      },
+      {
+        "subject": "loaded wound healing",
+        "relation": "exhibits",
+        "object": "collagen matrix remodeling"
+      },
+      {
+        "subject": "unloaded wound healing",
+        "relation": "exhibits",
+        "object": "proliferative phase"
+      },
+      {
+        "subject": "MAS global normalization",
+        "relation": "uses",
+        "object": "default target mean signal of 500"
+      },
+      {
+        "subject": "hindlimb unloading",
+        "relation": "causes",
+        "object": "delayed healing progression"
+      }
+    ]
+  },
+  {
+    "id": "OSD-132",
+    "title": "Whole genome sequencing and assembly of Eukaryotic microbes isolated from ISS environmental surface, Kirovograd region soil, Chernobyl Nuclear Power Plant and Chernobyl Exclusion Zone",
+    "description": "The whole-genome sequences of eight fungal strains that were selected for exposure to microgravity at the International Space Station are presented here. These baseline sequences will help to understand the observed production of novel bioactive compounds.",
+    "organism": [
+      "Beauveria bassiana",
+      "Aspergillus niger",
+      "Aspergillus terreus",
+      "Aureobasidium pullulans",
+      "Cladosporium cladosporioides",
+      "Fusarium solani",
+      "Trichoderma virens",
+      "Cladosporium sphaerospermum"
+    ],
+    "factor": [
+      "radiation"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2017-04-13",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-132",
+    "summary": "This study presents whole-genome sequences of eight fungal strains isolated from the International Space Station, soil, and Chernobyl environments, selected for microgravity exposure. The baseline genomic data aim to elucidate the production of novel bioactive compounds.",
+    "key_takeaways": [
+      "Whole-genome sequences of eight fungal strains were generated",
+      "Organisms were isolated from ISS, soil, and Chernobyl environments",
+      "Baseline data support analysis of novel bioactive compound production"
+    ],
+    "triplets": [
+      {
+        "subject": "Beauveria bassiana",
+        "relation": "isolated_from",
+        "object": "ISS environmental surface"
+      },
+      {
+        "subject": "Aspergillus niger",
+        "relation": "isolated_from",
+        "object": "Kirovograd region soil"
+      },
+      {
+        "subject": "Cladosporium sphaerospermum",
+        "relation": "isolated_from",
+        "object": "Chernobyl Exclusion Zone"
+      },
+      {
+        "subject": "radiation",
+        "relation": "affects",
+        "object": "fungal genomes"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "performed_on",
+        "object": "eight fungal strains"
+      },
+      {
+        "subject": "novel bioactive compounds",
+        "relation": "associated_with",
+        "object": "fungal strains"
+      }
+    ]
+  },
+  {
+    "id": "OSD-309",
+    "title": "Comparative Genomic Analysis of Klebsiella Exposed to Various Space Conditions at the International Space Station",
+    "description": "Due to the bacteria's evolved resistance to radiation, Klebsiella poses a great threat to not only planetary protection, but also to the integrity of future biological experiments in outer space. While previous literature has shown varying degrees of sensitivity in klebsiella to a high radiation environment, not much is known about the genetic component that yields this microbial advantage. Our research objective is to pinpoint the genetic advantage some Klebsiella species acquire as they are exposed to a space-like environment through a comparison of whole genomes sequences to better control microbial contamination onboard the ISS.",
+    "organism": [
+      "Klebsiella quasipneumoniae",
+      "Klebsiella pneumoniae",
+      "Klebsiella aerogenes"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2020-08-12",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-309",
+    "summary": "This study conducts a comparative genomic analysis of Klebsiella quasipneumoniae, Klebsiella pneumoniae, and Klebsiella aerogenes exposed to spaceflight conditions aboard the International Space Station. The goal is to pinpoint the genetic advantages these strains acquire in a space-like environment through whole genome sequencing, thereby informing microbial contamination control for future space missions.",
+    "key_takeaways": [
+      "Compare whole genomes of Klebsiella strains in space conditions",
+      "Identify genetic factors contributing to radiation resistance",
+      "Support planetary protection and ISS contamination control"
+    ],
+    "triplets": [
+      {
+        "subject": "Klebsiella quasipneumoniae",
+        "relation": "exposed_to",
+        "object": "spaceflight"
+      },
+      {
+        "subject": "Klebsiella pneumoniae",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "comparative genomic analysis",
+        "relation": "uses_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "causes",
+        "object": "radiation resistance"
+      },
+      {
+        "subject": "Klebsiella aerogenes",
+        "relation": "exhibits",
+        "object": "radiation resistance"
+      },
+      {
+        "subject": "Klebsiella quasipneumoniae",
+        "relation": "compared_to",
+        "object": "Klebsiella pneumoniae"
+      },
+      {
+        "subject": "microbial contamination",
+        "relation": "affects",
+        "object": "ISS missions"
+      }
+    ]
+  },
+  {
+    "id": "OSD-300",
+    "title": "Draft Genome Sequences of Members of the family Methylobacteriaceae Associated with the International Space Station",
+    "description": "Draft Genome Sequences of isolates belonging to family Methylobacteriaceae Isolated from the International Space Station",
+    "organism": [
+      "Methylobacterium sp.",
+      "Methylorubrum rhodesianum"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2021-01-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-300",
+    "summary": "This study provides draft genome sequences of Methylobacteriaceae isolates, including Methylobacterium sp. and Methylorubrum rhodesianum, obtained from the International Space Station. The genomes were generated to characterize microbial diversity and potential adaptations to the spaceflight environment.",
+    "key_takeaways": [
+      "Draft genomes of Methylobacterium sp. and Methylorubrum rhodesianum sequenced from ISS isolates",
+      "Experimental factors include spaceflight conditions and strain differences",
+      "Genome sequencing assay used to characterize microbial adaptation to space"
+    ],
+    "triplets": [
+      {
+        "subject": "Methylobacterium sp.",
+        "relation": "exposed_to",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Methylorubrum rhodesianum",
+        "relation": "exposed_to",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Methylobacterium sp.",
+        "relation": "studied_in",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "Methylorubrum rhodesianum",
+        "relation": "studied_in",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "affects",
+        "object": "Methylobacterium sp."
+      },
+      {
+        "subject": "strain",
+        "relation": "associated_with",
+        "object": "Methylorubrum rhodesianum"
+      }
+    ]
+  },
+  {
+    "id": "OSD-158",
+    "title": "Exposure to ionizing radiation induced persistent gene expression changes in mouse mammary gland",
+    "description": "Six to eight week old female C57BL/6J mice were exposed to 2 Gy of whole body xce xb3 radiation and mammary glands were surgically removed 2-month after radiation. RNA was isolated and microarray hybridization performed for gene expression analysis. 5 samples were analyzed: 2 controls at 2 months 1 2 Gy at 2 months and 2 7 Gy at 2 months",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Ionizing Radiation",
+      "Dose"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2014-05-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-158",
+    "summary": "This study investigated the persistent effects of ionizing radiation on gene expression in the mouse mammary gland. Female C57BL/6J mice were exposed to whole-body x-ray radiation at doses of 2 Gy and 7 Gy, and mammary gland tissue was analyzed two months post-exposure using microarray-based transcription profiling.",
+    "key_takeaways": [
+      "Ionizing radiation causes long-term transcriptional changes in mammary tissue.",
+      "Gene expression profiling revealed dose-dependent effects at 2 Gy and 7 Gy.",
+      "Persistent alterations were detected two months after radiation exposure."
+    ],
+    "triplets": [
+      {
+        "subject": "Mus musculus",
+        "relation": "studied_in",
+        "object": "mammary gland"
+      },
+      {
+        "subject": "mammary gland",
+        "relation": "exhibits",
+        "object": "persistent gene expression changes"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "induces",
+        "object": "gene expression changes"
+      },
+      {
+        "subject": "female mouse",
+        "relation": "exposed_to",
+        "object": "ionizing radiation"
+      },
+      {
+        "subject": "gene expression",
+        "relation": "analyzed_by",
+        "object": "transcription profiling"
+      }
+    ]
+  },
+  {
+    "id": "OSD-275",
+    "title": "Global DNA methylation profiling of radiation-induced rat mammary carcinomas",
+    "description": "To investigate DNA methylation patterns in rat mammary carcinomas induced by ionizing radiation. DNA methylation patterns were analyzed in radiation-induced rat mammary carcinomas and normal mammary gland tissues using CpG island microarray.",
+    "organism": [
+      "Rattus norvegicus"
+    ],
+    "factor": [
+      "Ionizing Radiation"
+    ],
+    "assay_type": [
+      "DNA methylation profiling"
+    ],
+    "mission": "",
+    "release_date": "2018-02-14",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-275",
+    "summary": "This study investigated DNA methylation patterns in rat mammary carcinomas induced by ionizing radiation, comparing tumor and normal mammary gland tissues from Rattus norvegicus. Using CpG island microarrays, the research analyzed global DNA methylation profiles to characterize radiation-induced epigenetic changes.",
+    "key_takeaways": [
+      "Radiation induces DNA methylation changes in mammary tissue",
+      "Comparative profiling contrasts carcinoma and normal gland methylation patterns",
+      "CpG microarray assay enabled global epigenetic mapping"
+    ],
+    "triplets": [
+      {
+        "subject": "Rattus norvegicus",
+        "relation": "studied_in",
+        "object": "radiation-induced mammary carcinomas"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "causes",
+        "object": "radiation-induced mammary carcinomas"
+      },
+      {
+        "subject": "radiation-induced mammary carcinomas",
+        "relation": "exhibits",
+        "object": "DNA methylation patterns"
+      },
+      {
+        "subject": "normal mammary gland tissue",
+        "relation": "compared_to",
+        "object": "radiation-induced mammary carcinomas"
+      },
+      {
+        "subject": "DNA methylation profiling",
+        "relation": "uses_assay",
+        "object": "CpG island microarray"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "studied_in",
+        "object": "Rattus norvegicus"
+      }
+    ]
+  },
+  {
+    "id": "OSD-97",
+    "title": "Gene-expression profiling of Saccharomyces cerevisiae irradiated by high-LET radiations",
+    "description": "Ionizing radiations are categorized by linear energy transfer (LET) into low-LET and high-LET. High-LET is considered to have a higher relative biological effectiveness (RBE) than low-LET radiations. However the details of the effects have not been clearly determined. The aim of this study was to characterize the difference between high-LET and low LET radiations. The global effects of the three types of high-LET radiations (fast neutron heavy ion (C) and thermal neutron) were compared with the low-LET radiation (gamma ray) using yeast DNA microarrays. Highly induced genes by the three types of high-LET radiations were those genes related to oxidative stress. Oxidative stress was one of the common factors associated with the four types of radiations. Oxidative stress induced by high-LET radiations may be more serious than that induced by gamma rays. Additionally genes related to protein synthesis and the ubiquitin and proteasome system were detected. This suggests that more protein damages can be induced by high-LET radiation that denatures the proteins in yeast cells. The genes specifically altered by each type of high-LET radiation were also studied. Overall design: This series contains 4 kinds of irradiation-induced gene expression profiles. Triplicates hybridization was done in each irradiation exposure and each array have high and low power scanned data respectively. All biological samples were collected independently.",
+    "organism": [
+      "Saccharomyces cerevisiae"
+    ],
+    "factor": [
+      "Radiation Ionzing"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "NA",
+    "release_date": "2007-11-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-97",
+    "summary": "This study characterized differential gene expression in Saccharomyces cerevisiae exposed to four ionizing radiation types: fast neutron, heavy ion (C), thermal neutron, and gamma rays, using DNA microarrays. The goal was to compare the global effects of high-LET and low-LET radiations, focusing on oxidative stress and protein damage responses. Overall design included triplicate hybridizations with high and low power scanned data from independently collected biological samples.",
+    "key_takeaways": [
+      "High-LET radiations provoke stronger oxidative stress responses than low-LET gamma rays in yeast.",
+      "Protein damage response genes, including ubiquitin and proteasome system components, are upregulated after high-LET exposure.",
+      "Each radiation type uniquely alters gene expression, indicating distinct biological impacts beyond shared oxidative stress pathways."
+    ],
+    "triplets": [
+      {
+        "subject": "Saccharomyces cerevisiae",
+        "relation": "exposed_to",
+        "object": "ionizing radiation"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "causes",
+        "object": "oxidative stress"
+      },
+      {
+        "subject": "high-LET radiation",
+        "relation": "induces",
+        "object": "oxidative stress"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "uses_assay",
+        "object": "DNA microarrays"
+      },
+      {
+        "subject": "ubiquitin-proteasome system",
+        "relation": "affects",
+        "object": "high-LET radiation"
+      },
+      {
+        "subject": "Saccharomyces cerevisiae",
+        "relation": "exhibits",
+        "object": "differential gene expression"
+      }
+    ]
+  },
+  {
+    "id": "OSD-470",
+    "title": "Draft genome sequence of Klebsiella quasipneumoniae subsp. similipneumoniae strain IF3SW-P1 isolated from the International Space Station",
+    "description": "In 2015, the Advanced Resistive Exercise Device (ARED) foot panel on the International Space Station (ISS) was sampled to identify culturable microorganisms. The whole-genome of the strain IF3SW-P1 was sequenced using the Oxford Nanopore Technologies platform and identified as Klebsiella quasipneumoniae subsp. quasipneuomoniae, a Biosafety Level-2 (BSL-2) human pathogen. This whole-genome sequence will aid in comparative genomic analyses with Earth-origin pathogens for differences in virulence and antimicrobial resistance in microorganisms exposed to spaceflight conditions.",
+    "organism": [
+      "Klebsiella quasipneumoniae subsp. similipneumoniae"
+    ],
+    "factor": [
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "Expedition 42",
+    "release_date": "2022-03-17",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-470",
+    "summary": "In 2015, the ARED foot panel on the International Space Station was sampled to identify culturable microorganisms. The whole-genome of strain IF3SW-P1 was sequenced using Oxford Nanopore Technologies, identifying it as a BSL-2 human pathogen enabling comparative genomic analyses of virulence and antimicrobial resistance in spaceflight conditions.",
+    "key_takeaways": [
+      "ARED foot panel sampled on ISS in 2015",
+      "Oxford Nanopore Technologies whole-genome sequencing",
+      "Comparative genomic analysis of virulence and antimicrobial resistance in spaceflight"
+    ],
+    "triplets": [
+      {
+        "subject": "Klebsiella quasipneumoniae subsp. similipneumoniae",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Strain IF3SW-P1",
+        "relation": "studied_in",
+        "object": "Spaceflight"
+      },
+      {
+        "subject": "Strain IF3SW-P1",
+        "relation": "uses_assay",
+        "object": "Oxford Nanopore Technologies platform"
+      },
+      {
+        "subject": "Klebsiella quasipneumoniae subsp. similipneumoniae",
+        "relation": "exhibits",
+        "object": "BSL-2 pathogenicity"
+      },
+      {
+        "subject": "Strain IF3SW-P1",
+        "relation": "affects",
+        "object": "virulence and antimicrobial resistance"
+      }
+    ]
+  },
+  {
+    "id": "OSD-372",
+    "title": "Genome sequencing of Staphylococcus, Burkholderia, and Ralstonia bacterial isolates isolated from the ISS",
+    "description": "This repository holds genome assemblies for Staphylococcus, Burkholderia, and Ralstonia bacterial isolates isolated from the ISS between the years of 2006-2015. Information on the overall microbial isolation effort is stored under NASA's Life Science Data Archive experiment 13823 (https://lsda.jsc.nasa.gov/Experiment/exper/13823). For the genomes presented here, isolates were received from NASA's Johnson Space Center and their genomes were sequenced and assembled thanks to NASA Space Biology awards to Michael D. Lee (NNH16ZTT001N-MOBE) and Aubrie O'Rourke (80NSSC17K0035).",
+    "organism": [
+      "Staphylococcus auricularis",
+      "Staphylococcus epidermidis",
+      "Burkholderia cepacia",
+      "Burkholderia contaminans",
+      "Ralstonia pickettii",
+      "Ralstonia insidiosa",
+      "Staphylococcus saprophyticus",
+      "Staphylococcus lugdunensis",
+      "Staphylococcus aureus"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Collection Date",
+      "Sample Location"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2021-11-15",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-372",
+    "summary": "This NASA OSDR study generated genome assemblies for nine bacterial isolates (Staphylococcus, Burkholderia, and Ralstonia) collected from the International Space Station between 2006–2015. The sequencing aimed to characterize microbial genomes exposed to spaceflight conditions under NASA Space Biology awards.",
+    "key_takeaways": [
+      "Nine bacterial isolates from the ISS were genome-sequenced to characterize spaceflight-associated microbes.",
+      "Organisms included Staphylococcus, Burkholderia, and Ralstonia species collected between 2006–2015.",
+      "Sequencing was funded by NASA Space Biology awards to Michael D. Lee and Aubrie O'Rourke."
+    ],
+    "triplets": [
+      {
+        "subject": "Staphylococcus aureus",
+        "relation": "isolated_from",
+        "object": "ISS"
+      },
+      {
+        "subject": "Burkholderia cepacia",
+        "relation": "sequenced_using",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "Michael D. Lee",
+        "relation": "awarded_to",
+        "object": "NASA Space Biology"
+      },
+      {
+        "subject": "Ralstonia pickettii",
+        "relation": "collected_from",
+        "object": "ISS"
+      },
+      {
+        "subject": "Sample Location",
+        "relation": "recorded_in",
+        "object": "Experiment 13823"
+      },
+      {
+        "subject": "ISS isolates",
+        "relation": "exposed_to",
+        "object": "Spaceflight"
+      }
+    ]
+  },
+  {
+    "id": "OSD-73",
+    "title": "Transcriptome Profiles in Normal Human Bronchial Epithelial Cells after Exposure to gamma-rays and different HZE particles",
+    "description": "Distinct transcriptome profiles in response to low-LET and high-LET, and different radiation qualities of HZE particles. Total RNA obtained from HBEC3KT cells after 1, 4, 12 and 24 hours of radiation. Mock-irradiated samples at each time point and control samples before radiation (0 hour) were also collected.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "factor": [
+      "Ionizing Radiation",
+      "Absorbed Radiation Dose",
+      "Time of Sample Collection After Treatment"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2014-05-07",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-73",
+    "summary": "This study investigates distinct transcriptome responses in normal human bronchial epithelial cells exposed to gamma-rays and various HZE particles, focusing on low-LET versus high-LET radiation qualities. Using transcription profiling, researchers analyzed total RNA from HBEC3KT cells collected at 1, 4, 12, and 24 hours post-exposure, including mock-irradiated and 0-hour baseline controls.",
+    "key_takeaways": [
+      "Distinct radiation qualities produce unique transcriptome profiles in human bronchial epithelial cells",
+      "Temporal gene expression patterns change across 1, 4, 12, and 24 hours after irradiation",
+      "Mock-irradiated and 0-hour controls provide essential baselines for radiation response comparison"
+    ],
+    "triplets": [
+      {
+        "subject": "Homo sapiens",
+        "relation": "studied_in",
+        "object": "Normal Human Bronchial Epithelial Cells"
+      },
+      {
+        "subject": "HBEC3KT cells",
+        "relation": "exposed_to",
+        "object": "Ionizing Radiation"
+      },
+      {
+        "subject": "Transcriptome profiles",
+        "relation": "exhibits",
+        "object": "radiation-quality-dependent variation"
+      },
+      {
+        "subject": "Absorbed Radiation Dose",
+        "relation": "varies_with",
+        "object": "Time of Sample Collection After Treatment"
+      },
+      {
+        "subject": "Mock-irradiated samples",
+        "relation": "compared_to",
+        "object": "Radiation-exposed samples"
+      }
+    ]
+  },
+  {
+    "id": "OSD-232",
+    "title": "The response of murine cartilages to 30 days of microgravity",
+    "description": "Articular and sterno-costal cartilages were isolated from skeletally-mature mice flown for 30 days on the BION-M1 mission. Samples were characterized histologically for proteoglycan loss and at the gene expression levels using Affymetrix gene arrays.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Tissue"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "BION-M1",
+    "release_date": "2019-05-03",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-232",
+    "summary": "This study investigated the response of murine cartilages to 30 days of microgravity, focusing on articular and sterno-costal tissues from skeletally-mature mice flown on the BION-M1 mission. Researchers combined histological assessment of proteoglycan loss with gene expression profiling using Affymetrix arrays to characterize spaceflight-induced biological changes.",
+    "key_takeaways": [
+      "Microgravity exposure alters murine cartilage gene expression",
+      "Histology confirms proteoglycan loss in spaceflight-exposed tissues",
+      "Affymetrix profiling identifies transcriptional responses to spaceflight"
+    ],
+    "triplets": [
+      {
+        "subject": "mus musculus",
+        "relation": "exposed_to",
+        "object": "30 days of microgravity"
+      },
+      {
+        "subject": "articular cartilage",
+        "relation": "studied_in",
+        "object": "spaceflight experiment"
+      },
+      {
+        "subject": "proteoglycan loss",
+        "relation": "causes",
+        "object": "gene expression changes"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "uses_assay",
+        "object": "Affymetrix gene arrays"
+      },
+      {
+        "subject": "murine cartilage",
+        "relation": "exhibits",
+        "object": "proteoglycan loss"
+      },
+      {
+        "subject": "skeletally-mature mice",
+        "relation": "flown_on",
+        "object": "BION-M1 mission"
+      }
+    ]
+  },
+  {
+    "id": "OSD-94",
+    "title": "DNA copy number analysis from mice with radiation-induced acute myeloid leukemia",
+    "description": "Certain mouse strains such as CBA C3H and RFM have high incidence of radiation-induced acute myeloid leukemia (AML). The data in this series wer generated by using spleen DNA from CBA mice which were irraidated with either gamma-rays or heavy ion (HZE) particles. Spleen DNA with radiation-induced AML was compared with DNA from normal CBA mice. Comparison of spleen DNA from CBA mice with radiation-induced AML vs genomic DNA from normal CBA mice",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "ionizing radiation",
+      "Neoplasm"
+    ],
+    "assay_type": [
+      "copy number variation profiling"
+    ],
+    "mission": "NA",
+    "release_date": "2012-10-05",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-94",
+    "summary": "This study profiles DNA copy number variations in CBA mice exposed to ionizing radiation to model radiation-induced acute myeloid leukemia. Spleen DNA from mice with radiation-induced AML was compared to genomic DNA from normal CBA mice, focusing on the genomic impact of gamma-rays and heavy ion (HZE) particles. Copy number variation profiling was used to identify radiation-specific genomic alterations in radiation-sensitive mouse strains.",
+    "key_takeaways": [
+      "CBA mice exposed to gamma-rays or HZE particles develop radiation-induced acute myeloid leukemia",
+      "Spleen DNA copy number variations were profiled using copy number variation profiling assay",
+      "Comparison between AML-affected and normal CBA mice reveals radiation-induced genomic alterations"
+    ],
+    "triplets": [
+      {
+        "subject": "CBA mouse",
+        "relation": "exposed_to",
+        "object": "ionizing radiation"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "causes",
+        "object": "acute myeloid leukemia"
+      },
+      {
+        "subject": "spleen DNA",
+        "relation": "uses_assay",
+        "object": "copy number variation profiling"
+      },
+      {
+        "subject": "acute myeloid leukemia",
+        "relation": "studied_in",
+        "object": "Mus musculus"
+      },
+      {
+        "subject": "gamma-rays",
+        "relation": "exposed_to",
+        "object": "CBA mouse"
+      },
+      {
+        "subject": "HZE particles",
+        "relation": "exposed_to",
+        "object": "CBA mouse"
+      },
+      {
+        "subject": "spleen DNA",
+        "relation": "compared_to",
+        "object": "normal CBA mouse genomic DNA"
+      }
+    ]
+  },
+  {
+    "id": "OSD-391",
+    "title": "Draft Genome Sequences of Heat-Shock Tolerant Firmicutes Isolated from a Spacecraft Assembly Facility",
+    "description": "Heat-shock tolerant Firmicutes belonging to Bacillales and Micrococcales were isolated from space-craft relevant surfaces in the Spacecraft and Assembly Facility at the Jet Propulsion Laboratory, and 63 draft genome sequences were assembled and identified. Further analyses of these genomes can provide insight into methods for preventing forward contamination.",
+    "organism": [
+      "Bacillus licheniformis",
+      "Bacillus altitudinis",
+      "Alkalihalobacillus gibsonii",
+      "Staphylococcus saprophyticus",
+      "Bacillus safensis",
+      "Virgibacillus pantothenticus",
+      "Alkalihalobacillus clausii",
+      "Cytobacillus oceanisediminis",
+      "Priestia megaterium",
+      "Bacillus glycinifermentans",
+      "Oceanobacillus caeni",
+      "Bacillus subtilis",
+      "Bacillus pumilus",
+      "Micrococcus luteus",
+      "Brevibacillus parabrevis",
+      "Bacillus haynesii",
+      "Brevibacterium luteolum",
+      "Bacillus paralicheniformis"
+    ],
+    "factor": [
+      "Sample Location"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "",
+    "release_date": "2021-12-15",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-391",
+    "summary": "This study generated 63 draft genome sequences of heat-shock tolerant Firmicutes isolated from JPL spacecraft assembly facility surfaces to investigate their potential for preventing forward contamination. The organisms, primarily from Bacillales and Micrococcales orders, were characterized for their tolerance to thermal stress in spacecraft-relevant environments.",
+    "key_takeaways": [
+      "Heat-shock tolerant Firmicutes isolated from JPL spacecraft assembly surfaces",
+      "63 draft genomes assembled for forward contamination genomic analysis",
+      "Organisms primarily from Bacillales and Micrococcales orders characterized"
+    ],
+    "triplets": [
+      {
+        "subject": "Bacillus licheniformis",
+        "relation": "isolated_from",
+        "object": "JPL spacecraft assembly facility"
+      },
+      {
+        "subject": "63 draft genome sequences",
+        "relation": "uses_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "heat-shock tolerant Firmicutes",
+        "relation": "exhibits",
+        "object": "thermal resistance"
+      },
+      {
+        "subject": "forward contamination",
+        "relation": "studied_in",
+        "object": "spacecraft assembly environment"
+      },
+      {
+        "subject": "Sample Location",
+        "relation": "found_in",
+        "object": "Jet Propulsion Laboratory"
+      }
+    ]
+  },
+  {
+    "id": "OSD-86",
+    "title": "A study of alterations DNA epigenetic modifiincations (5mC and 5hmC) influenced by simulated microgravity in human lymphoblastoid cells",
+    "description": "Here, in this study we systematically examined the patterns of DNA methylation and hydroxy-methylation with its functional implications in gene regulation for the cultured TK6 lymphoblastoid cells upon exposure to micro-gravity conditions. The results reported here indicate that simulated microgravity alters methylation patterns in a limited way and subsequently the expression of genes involved in stress response like ATF3, FBXO17, MAP3K13 and VCL in TK6 cells. Overall design: Examination of 2 different DNA modifications with 2 replicates each for 1 cell type.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "factor": [
+      "Microgravity Simulation",
+      "Antibody"
+    ],
+    "assay_type": [
+      "DNA methylation profiling"
+    ],
+    "mission": "",
+    "release_date": "2016-02-02",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-86",
+    "summary": "This study investigates the effects of simulated microgravity on DNA epigenetic modifications (5mC and 5hmC) in human lymphoblastoid TK6 cells. It examines how microgravity-induced alterations influence DNA methylation patterns and stress-response gene expression.",
+    "key_takeaways": [
+      "Simulated microgravity modifies 5mC and 5hmC patterns in TK6 cells.",
+      "DNA methylation changes are linked to stress-response gene expression in lymphoblastoid cells.",
+      "The study uses antibody-based DNA methylation profiling under microgravity conditions."
+    ],
+    "triplets": [
+      {
+        "subject": "Homo sapiens",
+        "relation": "studied_in",
+        "object": "TK6 lymphoblastoid cells"
+      },
+      {
+        "subject": "TK6 cells",
+        "relation": "exposed_to",
+        "object": "simulated microgravity"
+      },
+      {
+        "subject": "5mC",
+        "relation": "measured_by",
+        "object": "DNA methylation profiling"
+      },
+      {
+        "subject": "5hmC",
+        "relation": "measured_by",
+        "object": "DNA methylation profiling"
+      },
+      {
+        "subject": "simulated microgravity",
+        "relation": "alters",
+        "object": "DNA methylation patterns"
+      },
+      {
+        "subject": "DNA methylation patterns",
+        "relation": "affects",
+        "object": "stress response gene expression"
+      }
+    ]
+  },
+  {
+    "id": "OSD-290",
+    "title": "Lower eukaryotic isolates belonging to class Tremellomycetes isolated from International Space Station Genome sequencing and assembly",
+    "description": "Genome sequencing and assembly of lower Eukaryotic isolates belonging to class Tremellomycetes isolated from International Space Station",
+    "organism": [
+      "Naganishia sp.",
+      "Naganishia adeliensis",
+      "Papiliotrema laurentii",
+      "Naganishia albida"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2020-04-06",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-290",
+    "summary": "This study performed genome sequencing and assembly of four lower eukaryotic Tremellomycetes isolates obtained from the International Space Station. The research characterized the genomic profiles of Naganishia and Papiliotrema strains exposed to the spaceflight environment.",
+    "key_takeaways": [
+      "Four Tremellomycetes isolates were sequenced from ISS environmental samples",
+      "Genomic data reveals strain-specific adaptations to spaceflight conditions",
+      "Genome sequencing and assembly provides baseline data for space biology research"
+    ],
+    "triplets": [
+      {
+        "subject": "Naganishia adeliensis",
+        "relation": "isolated_from",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Papiliotrema laurentii",
+        "relation": "undergoes_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "lower eukaryotic isolates",
+        "relation": "belongs_to_class",
+        "object": "Tremellomycetes"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "produces",
+        "object": "genome assembly"
+      },
+      {
+        "subject": "Naganishia sp.",
+        "relation": "exposed_to",
+        "object": "Spaceflight"
+      }
+    ]
+  },
+  {
+    "id": "OSD-582",
+    "title": "Resequencing of select microbial isolates from the International Space Station with the Nanopore MinION",
+    "description": "Microbial isolates from the NASA Space Biology-funded microbial tracking experiments were re-sequenced using the Oxford Nanopore MinION.",
+    "organism": [
+      "Staphylococcus saprophyticus",
+      "Pseudomonas fulva"
+    ],
+    "factor": [
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2023-02-27",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-582",
+    "summary": "Microbial isolates from the International Space Station, including Staphylococcus saprophyticus and Pseudomonas fulva, were re-sequenced using Oxford Nanopore MinION technology. The study aimed to characterize these microbes under spaceflight conditions to understand their genomic profiles in the space environment.",
+    "key_takeaways": [
+      "Staphylococcus saprophyticus and Pseudomonas fulva were re-sequenced from ISS isolates",
+      "Oxford Nanopore MinION used for genome sequencing in spaceflight conditions",
+      "Study supports NASA Space Biology microbial tracking experiments"
+    ],
+    "triplets": [
+      {
+        "subject": "Staphylococcus saprophyticus",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Pseudomonas fulva",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Staphylococcus saprophyticus",
+        "relation": "uses_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "Pseudomonas fulva",
+        "relation": "uses_assay",
+        "object": "genome sequencing"
+      },
+      {
+        "subject": "genome sequencing",
+        "relation": "uses_assay",
+        "object": "Oxford Nanopore MinION"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "exposed_to",
+        "object": "Staphylococcus saprophyticus"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "exposed_to",
+        "object": "Pseudomonas fulva"
+      }
+    ]
+  },
+  {
+    "id": "OSD-216",
+    "title": "HARV replication of the BRIC-23 Bacillus subtilis spaceflight",
+    "description": "Previous spaceflight experiments using Bacillus subtilis have reported altered transcriptome profiles during spaceflight compared to matching ground samples. This study tried to replicate those transcriptome changes using High Aspect Ratio Vessels (HARVs). B. subtilis spores were grown in HARVs using the same protocol and growth conditions as the BRIC-23 spaceflight mission. RNA was extracted from the HARV samples and sequenced for differential expression analysis. HARV differentially expressed genes were then compared to the genes identified as differentially expressed in the BRIC-23 mission to access the accuracy of HARVs as a model for spaceflight experiments.",
+    "organism": [
+      "Bacillus subtilis"
+    ],
+    "factor": [
+      "Microgravity Simulation"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2020-12-04",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-216",
+    "summary": "This study aimed to replicate the transcriptome changes observed in Bacillus subtilis during the BRIC-23 spaceflight mission using High Aspect Ratio Vessels (HARVs) as a microgravity simulation model. B. subtilis spores were cultured under identical conditions in HARVs, and their gene expression profiles were compared to those from the actual spaceflight experiment to assess HARV accuracy as a ground-based model.",
+    "key_takeaways": [
+      "HARVs simulated microgravity to replicate BRIC-23 transcriptome changes in Bacillus subtilis",
+      "RNA sequencing identified differentially expressed genes in HARV-cultured spores",
+      "Comparative analysis evaluated HARV accuracy as a ground-based spaceflight model"
+    ],
+    "triplets": [
+      {
+        "subject": "Bacillus subtilis",
+        "relation": "studied_in",
+        "object": "BRIC-23 mission"
+      },
+      {
+        "subject": "Bacillus subtilis spores",
+        "relation": "cultured_in",
+        "object": "High Aspect Ratio Vessel"
+      },
+      {
+        "subject": "microgravity simulation",
+        "relation": "mimics",
+        "object": "spaceflight conditions"
+      },
+      {
+        "subject": "RNA",
+        "relation": "analyzed_by",
+        "object": "transcription profiling"
+      },
+      {
+        "subject": "differentially expressed genes",
+        "relation": "identified_in",
+        "object": "Bacillus subtilis HARV samples"
+      },
+      {
+        "subject": "HARV replication study",
+        "relation": "compares_to",
+        "object": "BRIC-23 mission"
+      }
+    ]
+  },
+  {
+    "id": "OSD-350",
+    "title": "Draft genome sequences of Aspergillus and Penicillium species isolated from the International Space Station and Crew Resupply Vehicle Capsule",
+    "description": "Genome sequencing and assembly of fungal isolates belonging to Penicilliium and Aspergillus genera isolated from International Space Station",
+    "organism": [
+      "Aspergillus niger",
+      "Penicillium griseoroseum",
+      "Penicillium camemberti",
+      "Penicillium polonicum",
+      "Penicillium dipodomyicola",
+      "Aspergillus unguis",
+      "Penicillium chrysogenum"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Strain"
+    ],
+    "assay_type": [
+      "genome sequencing"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2021-03-23",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-350",
+    "summary": "This study performs genome sequencing and assembly of Aspergillus and Penicillium isolates obtained from the International Space Station and crew resupply vehicles. The goal is to characterize fungal genomes exposed to spaceflight conditions and identify strain-specific adaptations. Results provide foundational genomic data for studying microbial behavior in space environments.",
+    "key_takeaways": [
+      "Fungal isolates from ISS and resupply vehicles were whole-genome sequenced",
+      "Spaceflight and strain were key experimental factors in isolate selection",
+      "Generated genomes enable research on microbial adaptation to space environments"
+    ],
+    "triplets": [
+      {
+        "subject": "Aspergillus niger",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Penicillium chrysogenum",
+        "relation": "exposed_to",
+        "object": "Spaceflight"
+      },
+      {
+        "subject": "Fungal isolates",
+        "relation": "subjected_to",
+        "object": "Genome sequencing"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "influences",
+        "object": "Strain"
+      },
+      {
+        "subject": "Aspergillus and Penicillium",
+        "relation": "isolated_from",
+        "object": "Crew Resupply Vehicle Capsule"
+      },
+      {
+        "subject": "Genome sequencing",
+        "relation": "produces",
+        "object": "Draft genome sequences"
+      }
+    ]
+  },
+  {
+    "id": "OSD-788",
+    "title": "Impact of simulated microgravity on the growth and proteomic profile of Enterobacter cloacae",
+    "description": "The proteomics experiment involved analyzing the protein expression profiles of Enterobacter cloacae under different gravity conditions simulated in High Aspect Ratio Vessels (HARVs). The three conditions studied were normal gravity (NG), inverted normal gravity (INV), and low shear modeled microgravity (LSMMG). The goal was to assess how E. cloacae adapts to microgravity, given its relevance to astronaut health during spaceflight. By comparing the proteomic profiles across these conditions, the study identified significant changes in protein expression in LSMMG and INV compared to NG.",
+    "organism": [
+      "Enterobacter cloacae"
+    ],
+    "factor": [
+      "Microgravity Simulation",
+      "Growth Environment"
+    ],
+    "assay_type": [
+      "protein expression profiling"
+    ],
+    "mission": "NASA",
+    "release_date": "2025-03-28",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-788",
+    "summary": "The study investigated how simulated microgravity affects the proteomic profile and adaptation of Enterobacter cloacae, a bacterium relevant to astronaut health, using High Aspect Ratio Vessel (HARV) systems to model three gravity conditions: normal gravity, inverted normal gravity, and low shear modeled microgravity. By comparing protein expression profiles across these conditions, the research identified significant changes in protein expression in low shear modeled microgravity and inverted normal gravity relative to normal gravity, aiming to elucidate microbial adaptation mechanisms in spaceflight environments.",
+    "key_takeaways": [
+      "Microgravity simulation alters protein expression in Enterobacter cloacae.",
+      "Low shear modeled microgravity and inverted normal gravity induce distinct proteomic changes compared to normal gravity.",
+      "Findings inform microbial adaptation risks for astronaut health during spaceflight."
+    ],
+    "triplets": [
+      {
+        "subject": "Enterobacter cloacae",
+        "relation": "exposed_to",
+        "object": "microgravity simulation"
+      },
+      {
+        "subject": "protein expression profiling",
+        "relation": "analyzes",
+        "object": "proteomic profile"
+      },
+      {
+        "subject": "low shear modeled microgravity",
+        "relation": "causes",
+        "object": "significant changes in protein expression"
+      },
+      {
+        "subject": "inverted normal gravity",
+        "relation": "causes",
+        "object": "proteomic changes"
+      },
+      {
+        "subject": "Enterobacter cloacae",
+        "relation": "relevant_to",
+        "object": "astronaut health"
+      },
+      {
+        "subject": "normal gravity",
+        "relation": "baseline_for",
+        "object": "comparative proteomic analysis"
+      },
+      {
+        "subject": "high aspect ratio vessel",
+        "relation": "used_for",
+        "object": "microgravity simulation"
+      }
+    ]
+  },
+  {
+    "id": "OSD-57",
+    "title": "RNA-Seq analysis identifies potential modulators of gravity response in Ceratopteris spores: Evidence for modulation by calcium pumps and apyrase activity",
+    "description": "Gravity regulates the magnitude and direction of a trans-cell calcium current in germinating spores of Ceratopteris richardii. Blocking this current with nifedipine blocks the spore's downward polarity alignment, a polarization that is fixed by gravity 10 h after light induces the spores to germinate. RNA-seq analysis at 10 h was used to identify genes potentially important for the gravity response. The data set will be valuable for other developmental and phylogenetic studies.",
+    "organism": [
+      "Ceratopteris richardii"
+    ],
+    "factor": [
+      "Treatment"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "NASA",
+    "release_date": "2016-03-21",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-57",
+    "summary": "RNA-Seq analysis was used to identify genes potentially important for the gravity response in germinating Ceratopteris richardii spores. The study focused on modulation by calcium pumps and apyrase activity, particularly how a trans-cell calcium current establishes downward polarity alignment fixed by gravity 10 hours after light-induced germination.",
+    "key_takeaways": [
+      "RNA-Seq identified gravity-response modulators in Ceratopteris spores",
+      "Calcium pumps and apyrase activity are key candidates for gravity sensing",
+      "Downward polarity alignment in germinating spores is gravity-dependent and fixed by 10 hours post-germination"
+    ],
+    "triplets": [
+      {
+        "subject": "Ceratopteris richardii",
+        "relation": "studied_in",
+        "object": "gravity response"
+      },
+      {
+        "subject": "RNA-Seq",
+        "relation": "uses_assay",
+        "object": "transcription profiling"
+      },
+      {
+        "subject": "germinating spores",
+        "relation": "exhibits",
+        "object": "downward polarity alignment"
+      },
+      {
+        "subject": "calcium pumps",
+        "relation": "modulates",
+        "object": "gravity response"
+      },
+      {
+        "subject": "apyrase activity",
+        "relation": "modulates",
+        "object": "gravity response"
+      },
+      {
+        "subject": "nifedipine",
+        "relation": "blocks",
+        "object": "trans-cell calcium current"
+      },
+      {
+        "subject": "treatment",
+        "relation": "exposes",
+        "object": "Ceratopteris richardii spores"
+      }
+    ]
+  },
+  {
+    "id": "OSD-483",
+    "title": "small-RNA sequencing of sEV isolated from plasma of astronauts",
+    "description": "We sought to determine whether the spaceflight environment can induce alterations in small extracellular vesicles (sEV) smallRNA content and their utility as biomarkers. Using small RNA sequencing (sRNAseq), we evaluated the impact of the spaceflight environment on sEV miRNA content in peripheral blood (PB) plasma of 14 astronauts, who flew STS missions between 1998-2001. Samples were collected at three-time points:10 days before the launch (L-10), the day of return (R-0), and three days post-landing (R+3).",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Time"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "International Space Station (ISS)",
+    "release_date": "2022-01-12",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-483",
+    "summary": "This study examined whether spaceflight induces alterations in small RNA content within extracellular vesicles (sEV) isolated from astronaut plasma, evaluating their potential as biomarkers. Using small RNA sequencing, it profiled sEV miRNA in peripheral blood plasma samples collected at three time points—10 days before launch, landing day, and 3 days post-landing—from 14 astronauts who flew STS missions between 1998–2001.",
+    "key_takeaways": [
+      "Spaceflight induces alterations in sEV smallRNA content in astronaut plasma",
+      "Small RNA sequencing profiles miRNA across pre-flight, landing, and post-landing time points",
+      "sEV miRNA shows potential as a biomarker for spaceflight effects"
+    ],
+    "triplets": [
+      {
+        "subject": "Homo sapiens",
+        "relation": "studied_in",
+        "object": "peripheral blood plasma"
+      },
+      {
+        "subject": "sEV",
+        "relation": "isolated_from",
+        "object": "plasma"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "induces",
+        "object": "alterations in sEV miRNA content"
+      },
+      {
+        "subject": "small RNA sequencing",
+        "relation": "profiles",
+        "object": "sEV miRNA content"
+      },
+      {
+        "subject": "astronauts",
+        "relation": "subjected_to",
+        "object": "spaceflight environment"
+      },
+      {
+        "subject": "alterations in sEV miRNA",
+        "relation": "indicate",
+        "object": "biomarker potential"
+      }
+    ]
+  },
+  {
+    "id": "OSD-432",
+    "title": "Expression profiling reveals transcriptional regulation by Fbxw7/mTOR pathway in radiation-induced mouse thymic lymphomas",
+    "description": "We used gene transcript profiling to gain a deeper understanding of the role of FBXW7 in tumor development and to determine the influence of mTOR inhibition by rapamycin on tumor transcriptome and biological functions. In comparison to tumors from p53 single heterozygous (p53+/-) mice, we find that tumors from Fbxw7/p53 double heterozygous (Fbxw7+/-p53+/-) mice show significant deregulation of cholesterol metabolic processes independent of rapamycin treatment, while cell cycle related genes were upregulated in tumors from placebo treated Fbxw7+/-p53+/- mice, but not in tumors from rapamycin treated Fbxw7+/-p53+/- mice. On the other hand, tumors from rapamycin treated Fbxw7+/-p53+/- mice were enriched for genes involved in the integrated stress response, an adaptive mechanism to survive in stressful environments. p53+/− and p53+/−Fbxw7+/− mice were generated by crossing p53-/- mice with Fbxw7+/- mice. At 5 weeks of age, mice were exposed whole-body to a single dose of 4 Gy X-ray irradiation. Mice were divided randomly into two groups and treated with rapamycin or placebo. RNA was isolated from thymic lymphomas.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Ionizing Radiation",
+      "Genotype",
+      "Treatment"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2015-10-15",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-432",
+    "summary": "This study used gene transcript profiling to investigate the role of FBXW7 in radiation-induced thymic lymphomas and how mTOR inhibition by rapamycin influences tumor transcriptome and biological functions. It compared tumors from p53 heterozygous and Fbxw7/p53 double heterozygous mice exposed to ionizing radiation, revealing genotype-specific deregulation of cholesterol metabolism, cell cycle, and integrated stress response pathways.",
+    "key_takeaways": [
+      "Fbxw7 deficiency deregulates cholesterol metabolism in radiation-induced thymic lymphomas independent of rapamycin",
+      "Rapamycin treatment influences cell cycle gene expression in Fbxw7/p53 double heterozygous tumors",
+      "Rapamycin enriches integrated stress response genes as an adaptive mechanism in radiation-induced lymphomas"
+    ],
+    "triplets": [
+      {
+        "subject": "Mus musculus",
+        "relation": "exposed_to",
+        "object": "ionizing_radiation"
+      },
+      {
+        "subject": "Fbxw7/p53 double heterozygous genotype",
+        "relation": "affects",
+        "object": "cholesterol_metabolic_processes"
+      },
+      {
+        "subject": "Placebo treatment",
+        "relation": "affects",
+        "object": "cell_cycle_gene_expression"
+      },
+      {
+        "subject": "Rapamycin treatment",
+        "relation": "affects",
+        "object": "integrated_stress_response"
+      },
+      {
+        "subject": "Transcription profiling",
+        "relation": "uses_assay",
+        "object": "RNA_from_thymic_lymphomas"
+      },
+      {
+        "subject": "Ionizing_radiation",
+        "relation": "causes",
+        "object": "thymic_lymphomas"
+      }
+    ]
+  },
+  {
+    "id": "OSD-148",
+    "title": "Expression profiling of murine lung 70 days following exposure to fractionated or acute dose of 1.0 Gy 56Fe- particle irradiation",
+    "description": "Irradiation of the K-rasLA1 mouse model with a fractionated dose of 1.0Gy 56Fe- particles increases the incidence of invasive carcinoma compared to unirradiated controls or those irradiated with an acute dose. Microarray profiling was perfromed on whole lungs from K-rasLA1 mice in order to determine global expression changes in the lung following radiation exposure. RNA was extracted from K-rasLA1 lungs from unirradiated control animals or those irradiated with a fractionated or acute dose of 1.0Gy 56Fe- particles 70 days post-irradiation when lungs are still histologically indistiguishable and only contain benign lesions. 129S2 K-rasLA1 mice were either irradiated with an acute (1.0Gy x1; n = 15) or fractionated (0.2Gy x5; n=13) dose of 1.0Gy 56Fe- particles or left unirradiated (n=13). Animals were euthanized 70 days post-irradiation and RNA was extracted from the whole left lung of each animal.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Sex",
+      "Ionizing Radiation",
+      "Number of Radiation Doses"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2014-09-22",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-148",
+    "summary": "This study investigated global transcriptional changes in the lungs of K-rasLA1 mice 70 days after exposure to fractionated or acute doses of 1.0 Gy 56Fe-particle irradiation. Microarray-based transcription profiling was used to characterize gene expression differences between irradiated and unirradiated controls, focusing on the period when histological lesions remain benign.",
+    "key_takeaways": [
+      "Fractionated irradiation increases invasive carcinoma incidence compared to acute dosing.",
+      "Microarray profiling identified global lung expression changes at 70 days post-irradiation.",
+      "K-rasLA1 mice exhibited benign lesions despite 70-day post-irradiation analysis."
+    ],
+    "triplets": [
+      {
+        "subject": "K-rasLA1 mouse model",
+        "relation": "exposed_to",
+        "object": "1.0 Gy 56Fe-particle irradiation"
+      },
+      {
+        "subject": "lung tissue",
+        "relation": "studied_in",
+        "object": "Mus musculus"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "uses_assay",
+        "object": "microarray"
+      },
+      {
+        "subject": "fractionated dose",
+        "relation": "causes",
+        "object": "invasive carcinoma incidence"
+      },
+      {
+        "subject": "acute dose",
+        "relation": "affects",
+        "object": "global expression changes"
+      },
+      {
+        "subject": "RNA",
+        "relation": "extracted_from",
+        "object": "lung"
+      },
+      {
+        "subject": "lung tissue",
+        "relation": "exhibits",
+        "object": "global expression changes"
+      }
+    ]
+  },
+  {
+    "id": "OSD-156",
+    "title": "Identifying radiation exposure biomarkers from mouse blood transcriptome",
+    "description": "Here, we present a whole-genome survey of the murine transcriptomic response to physiologically-relevant radiation doses, 2 and 8 Gy. There are 18 distinct biological samples here. Mice were exposed to ionizing radiation (Cesium-138 source) and whole blood was collected by cardiac puncture 6 hours post treatment. Doses were 0 (7 samples), 2 (5 samples), and 8 (6 samples) gy.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Ionizing Radiation",
+      "Dose"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2012-05-31",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-156",
+    "summary": "This study presents a whole-genome survey of the murine transcriptomic response to physiologically relevant ionizing radiation doses of 2 and 8 Gy. Using whole-blood samples from Mus musculus collected 6 hours post-exposure, transcription profiling was performed across 18 biological samples to identify radiation exposure biomarkers.",
+    "key_takeaways": [
+      "mus musculus exposed to ionizing radiation doses of 2 and 8 gy",
+      "whole-blood transcriptome profiling performed 6 hours post-treatment",
+      "radiation exposure biomarkers identified from murine blood transcriptome"
+    ],
+    "triplets": [
+      {
+        "subject": "Mus musculus",
+        "relation": "exposed_to",
+        "object": "ionizing radiation"
+      },
+      {
+        "subject": "whole blood",
+        "relation": "analyzed_using",
+        "object": "transcription profiling"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "causes",
+        "object": "transcriptomic response"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "identifies",
+        "object": "radiation exposure biomarkers"
+      },
+      {
+        "subject": "whole blood",
+        "relation": "collected_at",
+        "object": "6 hours post treatment"
+      },
+      {
+        "subject": "Mus musculus",
+        "relation": "studied_in",
+        "object": "radiation dose experiment"
+      }
+    ]
+  },
+  {
+    "id": "OSD-149",
+    "title": "Comparison of gene expression profiles of normal human bronchial epithelial cells in 2D and 3D cultural conditions",
+    "description": "The experiment is part of a project to study DNA repair process after ionizing radiation in organotypic 3-dimentional human bronchial epithlial cell culture. Human bronchial epithelial cells were grown in tissue culture flask (2D) or in matrics gel (3D). Three independent cultures were done for each condition.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "factor": [
+      "Culture Condition",
+      "Ionizing Radiation"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "1970-01-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-149",
+    "summary": "This study compares gene expression profiles of normal human bronchial epithelial cells cultured in 2D versus 3D conditions, focusing on DNA repair following ionizing radiation exposure. Homo sapiens cells were analyzed using transcription profiling across three independent cultures per condition to assess the influence of culture geometry on radiation response.",
+    "key_takeaways": [
+      "Comparison of gene expression between 2D and 3D cultures",
+      "Focus on DNA repair mechanisms after ionizing radiation in human bronchial epithelium",
+      "Use of transcription profiling with three independent biological replicates"
+    ],
+    "triplets": [
+      {
+        "subject": "normal human bronchial epithelial cells",
+        "relation": "cultured_in",
+        "object": "2D condition"
+      },
+      {
+        "subject": "normal human bronchial epithelial cells",
+        "relation": "cultured_in",
+        "object": "3D condition"
+      },
+      {
+        "subject": "normal human bronchial epithelial cells",
+        "relation": "exposed_to",
+        "object": "ionizing radiation"
+      },
+      {
+        "subject": "gene expression",
+        "relation": "measured_by",
+        "object": "transcription profiling"
+      },
+      {
+        "subject": "DNA repair",
+        "relation": "studied_in",
+        "object": "organotypic 3D human bronchial epithelial cell culture"
+      },
+      {
+        "subject": "ionizing radiation",
+        "relation": "induces",
+        "object": "DNA damage"
+      }
+    ]
+  },
+  {
+    "id": "OSD-225",
+    "title": "Expression profiling of soleus muscle under the effect of simulated spaceflight",
+    "description": "Spaceflight imposes the risk of skeletal muscle atrophy for astronauts. The understanding of muscle atrophy because of spaceflight is limited, but continued efforts are essential for developing countermeasures of this effect. A distinct difference between spaceflight-induced muscle atrophy and other forms of atrophy is the additional effect of cosmic rays in outer space. To study spaceflight-induced muscle atrophy, we performed two ground-based models of microgravity in a low dose radiation environment and studied transcriptional changes in rat soleus muscle using microarray technology.",
+    "organism": [
+      "Rattus norvegicus"
+    ],
+    "factor": [
+      "Hindlimb Unloading",
+      "Treatment"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2017-01-20",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-225",
+    "summary": "This study investigates transcriptional changes in rat soleus muscle to understand spaceflight-induced skeletal muscle atrophy. Researchers used ground-based models of microgravity, specifically hindlimb unloading, combined with low-dose radiation exposure to simulate spaceflight conditions. Microarray technology was employed to profile gene expression and identify molecular responses in the muscle tissue.",
+    "key_takeaways": [
+      "hindlimb_unloading simulates microgravity effects on rat soleus muscle",
+      "microarray_profiling reveals transcriptional changes under low dose radiation",
+      "results support development of countermeasures for spaceflight induced muscle atrophy"
+    ],
+    "triplets": [
+      {
+        "subject": "rattus norvegicus",
+        "relation": "studied_in",
+        "object": "soleus muscle"
+      },
+      {
+        "subject": "hindlimb_unloading",
+        "relation": "induces",
+        "object": "muscle atrophy"
+      },
+      {
+        "subject": "low_dose_radiation",
+        "relation": "combined_with",
+        "object": "hindlimb_unloading"
+      },
+      {
+        "subject": "soleus_muscle",
+        "relation": "analyzed_using",
+        "object": "microarray"
+      },
+      {
+        "subject": "gene_expression",
+        "relation": "profiled_by",
+        "object": "transcription_profiling"
+      }
+    ]
+  },
+  {
+    "id": "OSD-75",
+    "title": "MicroRNA expression of C. elegans in space environment",
+    "description": "Entire microRNA expression were analyzed using the Filgen Array miRNA Caenorhabditis elegans 232 probes (Filgen). In the microRNA expression analysis, we compared the expression data between two groups: micro-gravity samples (4 d and 8 d) and controls (4 d and 8 d ground control and 1 G centrifuge onboard ISS).",
+    "organism": [
+      "Caenorhabditis elegans"
+    ],
+    "factor": [
+      "Altered Gravity",
+      "Duration",
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "STS-129",
+    "release_date": "2011-02-16",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-75",
+    "summary": "This study analyzed microRNA expression in Caenorhabditis elegans under spaceflight conditions to assess the effects of altered gravity and duration. Micro-gravity samples (4d and 8d) were compared against ground and 1G centrifuge controls using Filgen Array miRNA profiling.",
+    "key_takeaways": [
+      "MicroRNA profiles differentiate micro-gravity from 1G centrifuge controls in C. elegans",
+      "Expression changes are influenced by both altered gravity and mission duration",
+      "Filgen Array miRNA profiling enabled comprehensive space-based transcriptional analysis"
+    ],
+    "triplets": [
+      {
+        "subject": "Caenorhabditis elegans",
+        "relation": "studied_in",
+        "object": "space environment"
+      },
+      {
+        "subject": "microRNA expression",
+        "relation": "uses_assay",
+        "object": "Filgen Array miRNA Caenorhabditis elegans 232 probes"
+      },
+      {
+        "subject": "micro-gravity samples",
+        "relation": "compared_with",
+        "object": "ground control and 1 G centrifuge onboard ISS"
+      },
+      {
+        "subject": "Altered Gravity",
+        "relation": "affects",
+        "object": "microRNA expression in C. elegans"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "influences",
+        "object": "transcription profiling outcomes"
+      },
+      {
+        "subject": "Caenorhabditis elegans",
+        "relation": "exhibits",
+        "object": "microRNA expression changes"
+      }
+    ]
+  },
+  {
+    "id": "OSD-41",
+    "title": "Microgravity effect on C. elegans N2/VC (CERISE, 8days)",
+    "description": "Microgravity effect on C. elegans gene expression was analysed by whole genome microarray. The worms were cultivated under microgravity for 8 days in the Japanese Module of the International Space Station. The samples of this study were divided three experimental groups: 1. microgravity for 8 days 2. artificial 1G control for 8 days on orbit 3. ground 1G control for 8 days This study was repeated with three biological and two technical replicates.",
+    "organism": [
+      "Caenorhabditis elegans"
+    ],
+    "factor": [
+      "Spaceflight",
+      "Altered Gravity"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "STS-129",
+    "release_date": "1970-01-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-41",
+    "summary": "This study investigated the effects of microgravity on Caenorhabditis elegans gene expression using whole genome microarrays. Worms were cultivated for 8 days aboard the International Space Station under microgravity, with comparisons to artificial and ground-based 1G controls.",
+    "key_takeaways": [
+      "Microgravity alters C. elegans gene expression",
+      "Comparative 1G controls establish transcriptional baselines",
+      "Whole genome microarray profiles spaceflight-induced changes"
+    ],
+    "triplets": [
+      {
+        "subject": "Caenorhabditis elegans",
+        "relation": "studied_in",
+        "object": "International Space Station"
+      },
+      {
+        "subject": "Microgravity",
+        "relation": "affects",
+        "object": "Caenorhabditis elegans gene expression"
+      },
+      {
+        "subject": "Whole genome microarray",
+        "relation": "uses_assay",
+        "object": "transcription profiling"
+      },
+      {
+        "subject": "C. elegans N2/VC",
+        "relation": "exposed_to",
+        "object": "microgravity for 8 days"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "causes",
+        "object": "transcriptional changes"
+      },
+      {
+        "subject": "Artificial 1G control",
+        "relation": "is_control_for",
+        "object": "microgravity condition"
+      }
+    ]
+  },
+  {
+    "id": "OSD-452",
+    "title": "Accelerated knowledge discovery from omics data by optimal experimental design",
+    "description": "How to design experiments that accelerate knowledge discovery on complex biological landscapes remains a tantalizing question. Here, we present OPEX, an optimal experimental design method to identify informative omics experiments for both experimental space exploration and model training. OPEX-guided exploration of Escherichia coli's cross-behavior potential, when exposed to novel biocide and antibiotic combinations, led to accelerated knowledge discovery with predictive models that are more accurate while needing 44% fewer data to train. Selecting experiments favoring broader exploration followed by fine-tuning emerged as the optimal strategy. This led to the discovery of 29 cross-protection and 4 cross-vulnerability conditions, with further validation revealing the central role of chaperones, stress response proteins and transport pumps in cross-stress exposure. This work demonstrates how active learning can be used to automate omics data collection for training accurate predictive models, evidence-driven decision making and accelerated knowledge discovery in life sciences.",
+    "organism": [
+      "Escherichia coli"
+    ],
+    "factor": [
+      "Treatment"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "",
+    "release_date": "2020-07-09",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-452",
+    "summary": "This study introduces OPEX, an optimal experimental design method for Escherichia coli, to accelerate knowledge discovery using transcription profiling. OPEX-guided exploration of cross-behavior potential under biocide and antibiotic combinations enabled predictive models that are more accurate while requiring 44% fewer training data.",
+    "key_takeaways": [
+      "OPEX reduces data needed for predictive modeling in E. coli omics studies",
+      "Optimal experiment selection balances broader exploration with fine-tuning for cross-stress discovery",
+      "Active learning automates omics data collection to accelerate life sciences knowledge discovery"
+    ],
+    "triplets": [
+      {
+        "subject": "Escherichia coli",
+        "relation": "studied_in",
+        "object": "optimal experimental design"
+      },
+      {
+        "subject": "Escherichia coli",
+        "relation": "exposed_to",
+        "object": "biocide and antibiotic combinations"
+      },
+      {
+        "subject": "OPEX",
+        "relation": "enables",
+        "object": "accelerated knowledge discovery"
+      },
+      {
+        "subject": "OPEX",
+        "relation": "reduces",
+        "object": "data needed for training predictive models"
+      },
+      {
+        "subject": "chaperones",
+        "relation": "involved_in",
+        "object": "cross-stress exposure"
+      },
+      {
+        "subject": "stress response proteins",
+        "relation": "associated_with",
+        "object": "cross-protection conditions"
+      }
+    ]
+  },
+  {
+    "id": "OSD-970",
+    "title": "Evidence for increased thermogenesis in female C57BL/6J mice housed aboard the international space station - white adipose tissue (WAT) data",
+    "description": "Sixteen-week-old female C57BL/6J mice were sacrificed aboard the International Space Station after 37 days of flight (RR-1 mission) and frozen carcasses returned to Earth. RNA was isolated from interscapular brown adipose tissue (BAT) and gonadal white adipose tissue (WAT). Spaceflight resulted in differential expression of genes in BAT consistent with increased non-shivering thermogenesis and differential expression of genes in WAT consistent with increased glucose uptake and metabolism, adipogenesis, and beta-oxidation. This study hosts WAT data, and the BAT data are available in OSD-969.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "SpaceX-4",
+    "release_date": "2026-03-03",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-970",
+    "summary": "Female C57BL/6J mice were housed aboard the International Space Station for 37 days during the RR-1 mission. RNA sequencing of white and brown adipose tissue revealed differential gene expression associated with increased thermogenesis, glucose uptake, adipogenesis, and beta-oxidation.",
+    "key_takeaways": [
+      "Spaceflight induced differential gene expression in white adipose tissue",
+      "WAT showed upregulation of glucose uptake, metabolism, adipogenesis, and beta-oxidation",
+      "BAT exhibited changes consistent with increased non-shivering thermogenesis"
+    ],
+    "triplets": [
+      {
+        "subject": "female C57BL/6J mouse",
+        "relation": "exposed_to",
+        "object": "spaceflight"
+      },
+      {
+        "subject": "white adipose tissue",
+        "relation": "studied_in",
+        "object": "Mus musculus"
+      },
+      {
+        "subject": "spaceflight",
+        "relation": "causes",
+        "object": "differential gene expression"
+      },
+      {
+        "subject": "differential gene expression",
+        "relation": "associated_with",
+        "object": "increased glucose uptake"
+      },
+      {
+        "subject": "brown adipose tissue",
+        "relation": "exhibits",
+        "object": "increased non-shivering thermogenesis"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "analyzes",
+        "object": "RNA"
+      }
+    ]
+  },
+  {
+    "id": "OSD-212",
+    "title": "Reproducible changes in gut microbiome reveal a shift in microbial and host metabolism during spaceflight",
+    "description": "Data were generated as part of a NASA-funded study (Turek F (PI) et al. Effects of Spaceflight on Gastrointestinal Microbiota in Mice: Mechanisms and Impact on Multi-System. NASA NRA: NRA NNH14ZTT002N). As part of the study, we requested and received samples from RR1. We generated 16S rRNA gene amplicon sequence data from DNA extracted from fecal samples, and compared these data to similar data generated on shuttle mission STS-135 and from ground-based studies of radiation. We assessed effect of flight conditions and radiation.",
+    "organism": [
+      "Microbiota"
+    ],
+    "factor": [
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "Amplicon Sequencing"
+    ],
+    "mission": "SpaceX-4",
+    "release_date": "2019-03-29",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-212",
+    "summary": "The study investigates reproducible changes in gut microbiota during spaceflight, assessing how spaceflight and radiation affect microbial and host metabolism. Using 16S rRNA amplicon sequencing of fecal samples, researchers compared flight data with ground-based radiation studies and shuttle mission STS-135 data.",
+    "key_takeaways": [
+      "Microbiota shift linked to spaceflight conditions",
+      "16S rRNA sequencing reveals metabolic changes in gut microbes",
+      "Comparative analysis includes STS-135 and radiation ground studies"
+    ],
+    "triplets": [
+      {
+        "subject": "Microbiota",
+        "relation": "exhibits",
+        "object": "metabolic shifts during spaceflight"
+      },
+      {
+        "subject": "Fecal Samples",
+        "relation": "analyzed_by",
+        "object": "Amplicon Sequencing"
+      },
+      {
+        "subject": "Spaceflight",
+        "relation": "affects",
+        "object": "Microbial Community Composition"
+      },
+      {
+        "subject": "Radiation",
+        "relation": "studied_in",
+        "object": "Ground-Based Radiation Studies"
+      },
+      {
+        "subject": "Shuttle Mission STS-135",
+        "relation": "compared_with",
+        "object": "Spaceflight Conditions"
+      },
+      {
+        "subject": "Host Metabolism",
+        "relation": "responds_to",
+        "object": "Gut Microbiota Changes"
+      }
+    ]
+  },
+  {
+    "id": "OSD-131",
+    "title": "Proton irradiation augments the reduction in tumor progression observed with advanced age",
+    "description": "Proton irradiation is touted for its improved tumor targeting due to the physical advantages of ion beams for radiotherapy. Recent studies from our laboratory have shown that in addition to targeting advantages proton irradiation can inhibit angiogenic and immune factors and thereby modulate tumor progression. High-energy protons also constitute a principal component of the galactic cosmic rays to which astronauts are exposed. Increased understanding of the biological effects of proton exposure would thus contribute to both improved cancer therapy and carcinogenesis risk assessment for space travel. In addition age plays a major role in tumor incidence and is a critical consideration for estimating cancer risk. We investigated the effects of host age and proton exposure on tumor progression. Tumor lag time and growth dynamics were tracked following injection of murine Lewis lung carcinoma (LLC) cells into young (68 day) versus old (736 day) mice with or without coincident irradiation. Tumor progression was suppressed in old compared to young mice. Differences in progression were further modulated by proton irradiation (1GeV) with increased inhibition evident in old mice. Through global transcriptome analysis TGFB1 and TGFB2 were determined to be key players that contributed to the tumor dynamics observed. These findings point to older hosts providing decreased systemic tumor support which can be further inhibited by proton irradiation. Overall design: For genome-wide expression profiling of tumor tissue Mouse WG-6 BeadArray chips (Illumina San Diego CA) were used. Total RNA was amplified with the Ambion Illumina TotalPrep Amplification Kit (Ambion Austin TX) and labeled from all replicate biological samples for each condition. For tumor replicates thirty tumor samples from adolescent and thirty tumor samples from old mice for a total of 60 tumor samples were used. All replicate samples were run individually. For each age group ten tumor samples had received proton irradiation while twenty tumor samples were from unirradiated mice (as described above). Total RNA was isolated and purified using TRIzol (Invitrogen) and quantified using an Agilent Bioanalyzer. Samples were deemed suitable for amplification and hybridization if they had 28s/18s = 2:1 RIN >7. Total RNA of 500ng per sample was amplified using AmbionTotalPrep and 1.5ug of the product was loaded onto the chips. Following hybridization at 55C the chips were washed and then scanned using the Illumina iScan System. The data was checked with GenomeStudio (Illumina) for quality control. In GenomeStudio data was background subtracted and rank invariant normalization was applied. Data was imported into MultiExperiment Viewer MeV for statistical analysis. The statistically significant genes were determined using MeV by applying a one-way ANOVA analysis with standard Bonferroni correction with a FDR <0.05 that resulted in a list of significant genes. Average gene expression signals <10 were filtered out due to signal being",
+    "organism": [
+      "Mus musculus"
+    ],
+    "factor": [
+      "Ionzing Radiation",
+      "Age"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "NA",
+    "release_date": "2014-01-01",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-131",
+    "summary": "This study investigates how host age and proton irradiation jointly affect tumor progression using a murine Lewis lung carcinoma model, tracking tumor dynamics and performing transcriptome analysis. Key findings reveal that older mice exhibit suppressed tumor growth, which is further inhibited by proton irradiation, with TGFB1 and TGFB2 identified as critical mediators of these effects.",
+    "key_takeaways": [
+      "Proton irradiation inhibits tumor progression more effectively in older hosts",
+      "TGFB1 and TGFB2 mediate age-related tumor dynamics",
+      "Young and old mice differentially support tumor growth following irradiation"
+    ],
+    "triplets": [
+      {
+        "subject": "mus musculus",
+        "relation": "studied_in",
+        "object": "tumor tissue"
+      },
+      {
+        "subject": "proton irradiation",
+        "relation": "modulates",
+        "object": "tumor progression"
+      },
+      {
+        "subject": "age",
+        "relation": "affects",
+        "object": "tumor dynamics"
+      },
+      {
+        "subject": "TGFB1",
+        "relation": "contributes_to",
+        "object": "tumor dynamics"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "uses_assay",
+        "object": "gene expression"
+      },
+      {
+        "subject": "old mice",
+        "relation": "exhibits",
+        "object": "suppressed tumor growth"
+      }
+    ]
+  },
+  {
+    "id": "OSD-113",
+    "title": "Expression Data from International C. elegans Experiment 1st (ICE-FIRST)",
+    "description": "The effect of microgravity on gene expression in C.elegans was comprehensively analysed by DNA microarray (Agilent). Overall design: Mix staged C. elegans N2 was exposed microgravity for 10 days.",
+    "organism": [
+      "Caenorhabditis elegans"
+    ],
+    "factor": [
+      "Spaceflight"
+    ],
+    "assay_type": [
+      "transcription profiling"
+    ],
+    "mission": "Expedition 9",
+    "release_date": "2016-08-31",
+    "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-113",
+    "summary": "This study investigates the transcriptional response of Caenorhabditis elegans to spaceflight-induced microgravity. Using DNA microarray analysis (Agilent), gene expression was profiled in mixed-stage N2 worms exposed to microgravity for 10 days. The work aims to elucidate molecular mechanisms underlying spaceflight effects on this model organism.",
+    "key_takeaways": [
+      "Spaceflight exposure alters gene expression in C. elegans",
+      "DNA microarray was used to profile transcriptional changes",
+      "10-day microgravity exposure provides insight into space biology"
+    ],
+    "triplets": [
+      {
+        "subject": "Caenorhabditis elegans",
+        "relation": "studied_in",
+        "object": "spaceflight"
+      },
+      {
+        "subject": "C. elegans N2",
+        "relation": "exposed_to",
+        "object": "microgravity"
+      },
+      {
+        "subject": "microgravity",
+        "relation": "causes",
+        "object": "gene expression changes"
+      },
+      {
+        "subject": "gene expression",
+        "relation": "analyzed_by",
+        "object": "DNA microarray"
+      },
+      {
+        "subject": "transcription profiling",
+        "relation": "uses_assay",
+        "object": "Agilent DNA microarray"
+      }
+    ]
+  }
+]
